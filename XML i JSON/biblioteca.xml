@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Biblioteca>
+ <!-- La biblioteca conté tres llibres. Cada bloc <llibre> agrupa les dades d'un llibre. -->
+	<llibre disponible="sí">
+		<ISBN>978-84-233-5033-4</ISBN>
+		<Títol>La plaça del diamant</Títol>
+		<Author>Mercè Rodoreda</Author>
+		<Any>1962</Any>
+		<Gènere>Novel·la</Gènere>
+		<Preu moneda="EUR">12,50</Preu>
+	</llibre>
+	
+	<llibre disponible="no">
+		<ISBN>978-84-662-1830-2</ISBN>
+		<Títol>Tirant lo Blanc</Títol>
+		<Authors>
+			<Author>Joanot Martorell</Author> 
+			<Author>Martí Joan de Galba</Author>
+		</Authors>
+		<Any>1490</Any>
+		<Gènere>Cavalleresca</Gènere>
+		<Preu moneda="EUR">15,00</Preu>
+	</llibre>
+	
+	<llibre disponible="sí">
+	<ISBN>978-84-9759-123-4</ISBN>
+		<Títol>Mecanoscrit del segon origen</Títol>
+		<Author>Manuel de Pedrolo</Author>
+		<Any>1974</Any>
+		<Gènere>Ciència-ficció</Gènere>
+		<Preu moneda="EUR">10,90</Preu>
+	</llibre>
+</Biblioteca>
+	
+		
